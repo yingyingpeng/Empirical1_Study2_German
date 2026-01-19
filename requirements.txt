@@ -1,0 +1,22 @@
+# ============================================
+# Project: Aspect Extraction and Similarity Analysis
+# Python Version: >=3.9
+# ============================================
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.4
+
+# Word Embeddings
+gensim==4.3.0
+
+# OpenAI API
+openai==1.26.0
+httpx==0.27.0
+backoff==2.2.1
+
+# Parallel Processing
+mpire==2.10.2
+
+# File Operations
+openpyxl==3.0.10
